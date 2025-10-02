@@ -1,0 +1,10 @@
+../Core/MyApp/App/admin.c:114:6:DisplayVersion	1
+../Core/MyApp/App/admin.c:150:6:DisplayMenu	1
+../Core/MyApp/App/admin.c:191:6:error_HaltOS	1
+../Core/MyApp/App/admin.c:209:6:CreateHandles	6
+../Core/MyApp/App/admin.c:238:6:Timer1_Handler	1
+../Core/MyApp/App/admin.c:264:6:CreateTasks	2
+../Core/MyApp/App/admin.c:290:14:GetTaskhandle	3
+../Core/MyApp/App/admin.c:311:6:SetTaskPriority	3
+../Core/MyApp/App/admin.c:339:6:StartStopTask	4
+../Core/MyApp/App/admin.c:373:6:CheckTaskData	7

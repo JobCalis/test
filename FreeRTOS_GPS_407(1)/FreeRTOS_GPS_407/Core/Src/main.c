@@ -2,7 +2,7 @@
 /**
   ******************************************************************************
   * @file           : main.c
-  * @brief          : Main program body
+  * @brief          : Main program body test
   *
   ******************************************************************************
   * @attention Het grootste deel van deze main.c wordt gegenereerd door STM.

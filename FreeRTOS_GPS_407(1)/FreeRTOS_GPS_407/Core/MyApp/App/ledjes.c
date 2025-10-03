@@ -53,7 +53,7 @@ void LED_Task1 (void *argument)
 	    * andere tasks die op deze mutex wachten, kunnen pas door nadat ik de mutex
 	    * heb vrijgegeven met Give.
 	    */
-		leds = 128; // start at led nr. 8
+		leds = 128; // start at led nr. 8 6
 		for (i=0; i<8; i++, leds>>=1)
 		{
         	LED_put(leds); // set leds
